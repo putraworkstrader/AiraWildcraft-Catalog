@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://airawildcraft.github.io/AiraWildcraft-Catalog/sitemap.xml
+Sitemap: https://putraworkstrader.github.io/AiraWildcraft-Catalog/sitemap.xml
